@@ -13,7 +13,7 @@ use GuzzleHttp\Client;
  */
 class FarazSMS
 {
-    const BASE = "https://api.iranpayamak.com";
+    const BASE = "https://api.farazsms.com";
 
     /** @var Client */
     private $http;
