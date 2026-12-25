@@ -1,6 +1,6 @@
 <?php
-// FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک)
-// https://farazsms.com · https://iranpayamak.com
+// Faraz SMS (فراز اس ام اس)
+// https://farazsms.com · https://docs.farazsms.com
 
 namespace FarazSMS;
 
