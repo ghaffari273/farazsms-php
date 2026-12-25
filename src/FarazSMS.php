@@ -1,15 +1,15 @@
 <?php
-// FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک)
-// Official client — https://farazsms.com · https://iranpayamak.com
+// Faraz SMS (فراز اس ام اس)
+// Official client — https://farazsms.com · https://docs.farazsms.com
 
 namespace FarazSMS;
 
 use GuzzleHttp\Client;
 
 /**
- * Lightweight official client for the FarazSMS / IranPayamak web services.
+ * Lightweight official client for the Faraz SMS web services.
  *
- * @see https://farazsms.com
+ * @see https://docs.farazsms.com
  */
 class FarazSMS
 {
@@ -31,7 +31,7 @@ class FarazSMS
     }
 
     /**
-     * Low-level call — reaches every one of the 63 endpoints.
+     * Low-level call — reaches every one of the 65 endpoints.
      * Throws FarazException on a `status: "error"` envelope.
      */
     public function request($method, $path, $body = null, array $query = [])

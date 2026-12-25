@@ -1,9 +1,9 @@
 # farazsms/php
 
-**FarazSMS · IranPayamak** — فراز اس ام اس · ایران پیامک
-🌐 [farazsms.com](https://farazsms.com) · [iranpayamak.com](https://iranpayamak.com)
+**Faraz SMS** — فراز اس ام اس
+🌐 [farazsms.com](https://farazsms.com) · [docs.farazsms.com](https://docs.farazsms.com)
 
-Official PHP client for the **FarazSMS / IranPayamak** web services — send pattern/OTP, simple & bulk SMS, pull reports, manage your phonebook, and reach **all 63 endpoints** through a low-level `request()`.
+Official PHP client for the **Faraz SMS** web services — send pattern/OTP, simple & bulk SMS, pull reports, manage your phonebook, and reach **all 65 endpoints** through a low-level `request()`.
 
 PHP 7.4+ · PSR-4 · throws on API errors.
 
@@ -50,6 +50,8 @@ try {
 | Reference | `provinces()` · `numberBanks()` |
 
 **Anything else** (tickets, orders, voice, LBS, …) via `request($method, $path, $body)`.
+
+API reference: [https://docs.farazsms.com](https://docs.farazsms.com)
 
 ## License
 
